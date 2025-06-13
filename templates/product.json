@@ -1,0 +1,215 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "selector_mode": "dropdown",
+            "color_mode": "color",
+            "size_chart_page": "size-chart"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        },
+        "liquid_XDmYcD": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<div class=\"shipping-info\">\n         <p>Get it between <strong>Friday May 23rd - Wednesday May 28th<\/strong><\/p>\n         <a href=\"your-shipping-link\">Check Shipping Charges →<\/a>\n         <p>Can Measurements Be Customized? <strong>Yes<\/strong> (<a href=\"https:\/\/cz576a9m47besnyt-72466366688.shopifypreview.com\/pages?preview_key=88bbec782701a58873ad0bf577f0b9b5\" >How?<\/a>)<\/p>\n         <p>Is The Product Returnable? <strong>Yes<\/strong><\/p>\n         <small>*Customized orders and Adult sizes are not returnable<\/small>\n     <\/div>"
+          }
+        },
+        "description_iEa3kh": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "liquid_XDmYcD",
+        "description_iEa3kh"
+      ],
+      "settings": {
+        "show_vendor": false,
+        "show_sku": true,
+        "show_taxes_included": true,
+        "show_product_rating": true,
+        "show_sticky_add_to_cart": true,
+        "show_share_buttons": true,
+        "help_page": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "show_thumbnails_on_mobile": true,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide"
+      }
+    },
+    "product-content": {
+      "type": "product-content",
+      "blocks": {
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "description"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "product_recommendations_PFgDAz": {
+      "type": "product-recommendations",
+      "custom_css": [
+        "@media screen and (max-width: 740px) {@media screen and (max-width: 740px) {.product-list__inner {grid-template-columns: initial; } }}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "You may also like",
+        "recommendations_count": 4,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "recently_viewed_products_UgeWQC": {
+      "type": "recently-viewed-products",
+      "custom_css": [
+        "@media screen and (max-width: 740px) {@media screen and (max-width: 740px) {.product-list__inner {grid-template-columns: initial; } }}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Recently viewed",
+        "products_count": 4,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "smi_icon_with_text_1_1_Waaqqx": {
+      "type": "smi-icon-with-text-1-1",
+      "blocks": {
+        "background_yb9PHU": {
+          "type": "background",
+          "settings": {
+            "background_simple": "",
+            "animation": "none",
+            "video_url": "",
+            "background_overlay": ""
+          }
+        },
+        "icon_with_text_Rqnwx9": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "truck",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Free Shipping",
+            "heading_size": "smi-h6",
+            "content": "<p>Free Shipping On Every Orders<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_BrRQ4g": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "phone",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Customer Service",
+            "heading_size": "smi-h6",
+            "content": "<p><a href=\"tel:+919819405205\" title=\"tel:+919819405205\">+919909800996 <\/a>Monday to Saturday · 10am - 7pm · India Time<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_c8zfbn": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "verify",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Secure Payment",
+            "heading_size": "smi-h6",
+            "content": "<p>Your payment information is processed securely<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_FwWnmY": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "support",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Contact US",
+            "heading_size": "smi-h6",
+            "content": "<p>Need to contact us? Just send us an e-mail at <a href=\"mailto:support@kidsflower.in\" title=\"mailto:support@kidsflower.in\">support@kidsflower.in<\/a><\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "color_tbX7AX": {
+          "type": "color",
+          "settings": {
+            "background_color": "#f5f5f5",
+            "background_gradient_color": "",
+            "text_color": "#000000",
+            "subtext_color": "#000000",
+            "outline_button_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "background_yb9PHU",
+        "icon_with_text_Rqnwx9",
+        "icon_with_text_BrRQ4g",
+        "icon_with_text_c8zfbn",
+        "icon_with_text_FwWnmY",
+        "color_tbX7AX"
+      ],
+      "custom_css": [],
+      "name": "✧Icon with text 1-1",
+      "settings": {
+        "container_full_width": false,
+        "sub_heading": "",
+        "heading": "",
+        "heading_size": "smi-h4",
+        "description": "",
+        "heading_alignment": "center",
+        "content_alignment": "center",
+        "number_of_columns_on_desktop": "4",
+        "number_of_columns_on_mobile": "1",
+        "enable_swipe_on_mobile": true,
+        "sticky_page_dot_style": "dynamic",
+        "icon_position": "top",
+        "color_scheme": "scheme_3",
+        "padding_top": 26,
+        "padding_bottom": 26
+      }
+    }
+  },
+  "order": [
+    "main",
+    "product-content",
+    "product_recommendations_PFgDAz",
+    "recently_viewed_products_UgeWQC",
+    "smi_icon_with_text_1_1_Waaqqx"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "sections": {
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_UCWQY9": {
+          "type": "collection",
+          "settings": {
+            "collection": "girls",
+            "label": "",
+            "button_text": "view more",
+            "button_url": "shopify:\/\/collections\/girls"
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "women",
+            "label": "",
+            "button_text": "View More",
+            "button_url": "shopify:\/\/collections\/women"
+          }
+        }
+      },
+      "block_order": [
+        "collection_UCWQY9",
+        "collection-1"
+      ],
+      "custom_css": [],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 12,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "smi_icon_with_text_1_1_mrUkni": {
+      "type": "smi-icon-with-text-1-1",
+      "blocks": {
+        "icon_with_text_d89rXN": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "truck",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Free Shipping",
+            "heading_size": "smi-h6",
+            "content": "<p>Free Shipping On Every Orders<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_ydi98L": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "phone",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Customer Service",
+            "heading_size": "smi-h6",
+            "content": "<p><a href=\"tel:+919819405205\" title=\"tel:+919819405205\">+919909800996<\/a> Monday to Saturday · 10am - 7pm · India Time<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_3C8PCe": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "verify",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Secure Payment",
+            "heading_size": "smi-h6",
+            "content": "<p>Your payment information is processed securely <\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_bP7dEM": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "support",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Contact US",
+            "heading_size": "smi-h6",
+            "content": "<p>Need to contact us? Just send us an e-mail at <a href=\"mailto:support@kidsflower.in\" title=\"mailto:support@kidsflower.in\">support@kidsflower.in<\/a><\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "color_bxFP3E": {
+          "type": "color",
+          "settings": {
+            "background_color": "#f5f5f5",
+            "background_gradient_color": "",
+            "text_color": "#1b1b1b",
+            "subtext_color": "#1b1b1b",
+            "outline_button_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "icon_with_text_d89rXN",
+        "icon_with_text_ydi98L",
+        "icon_with_text_3C8PCe",
+        "icon_with_text_bP7dEM",
+        "color_bxFP3E"
+      ],
+      "name": "✧Icon with text 1-1",
+      "settings": {
+        "container_full_width": false,
+        "sub_heading": "",
+        "heading": "",
+        "heading_size": "smi-h3",
+        "description": "",
+        "heading_alignment": "center",
+        "content_alignment": "center",
+        "number_of_columns_on_desktop": "4",
+        "number_of_columns_on_mobile": "1",
+        "enable_swipe_on_mobile": true,
+        "sticky_page_dot_style": "dynamic",
+        "icon_position": "top",
+        "color_scheme": "scheme_3",
+        "padding_top": 26,
+        "padding_bottom": 26
+      }
+    }
+  },
+  "order": [
+    "featured-collections",
+    "smi_icon_with_text_1_1_mrUkni"
+  ]
+}

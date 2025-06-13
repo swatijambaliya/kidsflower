@@ -1,0 +1,131 @@
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_collection_title": true,
+        "show_collection_description": true,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 30,
+        "quick_links": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 24,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "always_visible",
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "smi_icon_with_text_1_1_H4BhxF": {
+      "type": "smi-icon-with-text-1-1",
+      "blocks": {
+        "icon_with_text_HKnzDG": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "truck",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Free Shipping",
+            "heading_size": "smi-h6",
+            "content": "<p>Free Shipping On Every Orders<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_KaDqjP": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "phone",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Customer Service",
+            "heading_size": "smi-h6",
+            "content": "<p><a href=\"tel:+919819405205\" title=\"tel:+919819405205\">+919909800996 <\/a>Monday to Saturday · 10am - 7pm · India Time<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_pB4Aci": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "verify",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Secure Payment",
+            "heading_size": "smi-h6",
+            "content": "<p>Your payment information is processed securely<\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "icon_with_text_kEj6jU": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "support",
+            "icon_size": 36,
+            "icon_bg": "#f0fae7",
+            "heading": "Contact US",
+            "heading_size": "smi-h6",
+            "content": "<p>Need to contact us? Just send us an e-mail at <a href=\"mailto:support@kidsflower.in\" title=\"mailto:support@kidsflower.in\">support@kidsflower.in<\/a><\/p>",
+            "button_label": "",
+            "link1": ""
+          }
+        },
+        "color_xyC6YF": {
+          "type": "color",
+          "settings": {
+            "background_color": "#f5f5f5",
+            "background_gradient_color": "",
+            "text_color": "#000000",
+            "subtext_color": "#000000",
+            "outline_button_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "icon_with_text_HKnzDG",
+        "icon_with_text_KaDqjP",
+        "icon_with_text_pB4Aci",
+        "icon_with_text_kEj6jU",
+        "color_xyC6YF"
+      ],
+      "name": "✧Icon with text 1-1",
+      "settings": {
+        "container_full_width": false,
+        "sub_heading": "",
+        "heading": "",
+        "heading_size": "smi-h4",
+        "description": "",
+        "heading_alignment": "center",
+        "content_alignment": "center",
+        "number_of_columns_on_desktop": "4",
+        "number_of_columns_on_mobile": "1",
+        "enable_swipe_on_mobile": true,
+        "sticky_page_dot_style": "dynamic",
+        "icon_position": "top",
+        "color_scheme": "scheme_3",
+        "padding_top": 26,
+        "padding_bottom": 26
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "main",
+    "smi_icon_with_text_1_1_H4BhxF"
+  ]
+}
