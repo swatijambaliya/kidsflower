@@ -27,8 +27,19 @@
             "buy_now_button_text_color": "rgba(0,0,0,0)"
           }
         },
+        "shipping_V7rWw9": {
+          "type": "shipping",
+          "settings": {
+            "order_value_1": "Less Than ₹ 2,000 INR",
+            "shipping_charge_1": "₹ 99 INR",
+            "order_value_2": "₹ 2,000 INR+",
+            "shipping_charge_2": "FREE",
+            "content": "<p>After placing an order, you will receive an email asking you to provide custom measurements. You can simply reply to that email with the measurements you would like.<\/p><ul><li>Providing custom measurements is optional. Orders will be processed with recommended standard measurements if custom measurements are not received within 24 hours of placing the order<\/li><li>Products that are customized are not eligible for returns<\/li><\/ul>"
+          }
+        },
         "liquid_XDmYcD": {
           "type": "liquid",
+          "disabled": true,
           "settings": {
             "liquid": "<div class=\"shipping-info\">\n         <p>Get it between <strong>Friday May 23rd - Wednesday May 28th<\/strong><\/p>\n         <a href=\"your-shipping-link\">Check Shipping Charges →<\/a>\n         <p>Can Measurements Be Customized? <strong>Yes<\/strong> (<a href=\"https:\/\/cz576a9m47besnyt-72466366688.shopifypreview.com\/pages?preview_key=88bbec782701a58873ad0bf577f0b9b5\" >How?<\/a>)<\/p>\n         <p>Is The Product Returnable? <strong>Yes<\/strong><\/p>\n         <small>*Customized orders and Adult sizes are not returnable<\/small>\n     <\/div>"
           }
@@ -42,6 +53,7 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
+        "shipping_V7rWw9",
         "liquid_XDmYcD",
         "description_iEa3kh"
       ],
@@ -185,7 +197,6 @@
         "color_tbX7AX"
       ],
       "custom_css": [],
-      "name": "✧Icon with text 1-1",
       "settings": {
         "container_full_width": false,
         "sub_heading": "",

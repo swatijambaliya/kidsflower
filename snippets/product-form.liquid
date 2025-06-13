@@ -3,7 +3,7 @@
 {%- assign size_label_list = 'general.label.size' | t | replace: ', ', ',' | downcase | split: ',' -%}
 {%- assign product_form_id = 'product-form-' | append: section.id | append: '-' | append: product.id -%}
 
-<div class="product-form">
+<div class="product-form" data-shipday="{{ product.metafields.custom.shipping_days }}">
   {%- for block in section.blocks -%}
     {%- case block.type -%}
       {%- comment -%}
@@ -245,7 +245,142 @@
           </div>
         {%- endif -%}
 
-      {%- comment -%}
+   
+          {% when 'shipping' %}
+            <div class="lm-grey-box">
+              <p class="prd-shippping-estimate"></p>
+
+              <p>
+                <button type="button" is="toggle-button" class="product-form__option-link link text--subdued hidden-phone" aria-controls="product-{{ section.id }}-{{ product.id }}-shipping-drawer" aria-expanded="false">Check Shipping Charges →</button>
+                <button type="button" is="toggle-button" class="product-form__option-link link text--subdued hidden-tablet-and-up" aria-controls="product-{{ section.id }}-{{ product.id }}-shipping-popover" aria-expanded="false">Check Shipping Charges →</button>
+              </p> 
+               
+              {% if product.metafields.custom.can_measurements_be_customized %}
+                
+              {% endif %}
+              <p>
+                  Can Measurements Be Customized? <strong>Yes</strong>
+                  <button  type="button" is="toggle-button" class="product-form__option-link link text--subdued hidden-phone customization-how" aria-controls="product-{{ section.id }}-{{ product.id }}-measurement-drawer" aria-expanded="false">(How?)</button>
+                  <button  type="button" is="toggle-button" class="product-form__option-link link text--subdued hidden-tablet-and-up customization-how" aria-controls="product-{{ section.id }}-{{ product.id }}-measurement-popover" aria-expanded="false">(How?)</button> 
+               </p> 
+
+              {% if product.metafields.custom.is_returnable %}
+              
+              {% endif %}
+              
+                <p>Is The Product Returnable? <strong>Yes</strong> <br>
+                <span class="returnable_note">*Customised orders and Adult sizes are not returnable</span>
+                </P>
+              
+              
+            </div>
+     
+
+
+
+                  <drawer-content id="product-{{ section.id }}-{{ product.id }}-shipping-drawer" class="drawer drawer--large hidden-phone">
+                    <span class="drawer__overlay"></span>
+      
+                    <header class="drawer__header">
+                      <p class="drawer__title heading h6">Shipping Charges</p>
+                      <button type="button" class="drawer__close-button tap-area" data-action="close" title="{{ 'general.accessibility.close' | t | escape }}">
+                        {%- render 'icon' with 'close' -%}
+                      </button>
+                    </header>
+                    <div class="drawer__content drawer__content--padded-start">
+                      <div class="rte">
+                        <div class="table-wrapper">
+                          <table>
+                          <thead>
+                            <tr>
+                              <th>Total Order Value</th>
+                              <th>Shipping Charges</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {% for i in (1..2) %}
+                                {% capture order_value %}order_value_{{i}}{% endcapture %}
+                                {% capture shipping_charge %}shipping_charge_{{i}}{% endcapture %}
+                              <tr>
+                                <td>{{block.settings[order_value]}}</td>
+                                <td>{{block.settings[shipping_charge]}}</td>
+                              </tr>
+                            {% endfor %}
+                          </tbody>
+                        </table>
+                        </div>
+                      </div>
+                    </div>
+                  </drawer-content>
+                  <popover-content id="product-{{ section.id }}-{{ product.id }}-shipping-popover" class="popover hidden-tablet-and-up">
+                    <span class="popover__overlay"></span>
+        
+                    <header class="popover__header">
+                      <span class="popover__title heading h6">Shipping Charges</span>
+        
+                      <button type="button" class="popover__close-button tap-area tap-area--large" data-action="close" title="{{ 'general.accessibility.close' | t | escape }}">
+                        {%- render 'icon' with 'close' -%}
+                      </button>
+                    </header>
+                    <div class="popover__content">
+                      <div class="rte">
+                        <div class="table-wrapper">
+                          <table>
+                          <thead>
+                            <tr>
+                              <th>Total Order Value</th>
+                              <th>Shipping Charges</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {% for i in (1..2) %}
+                                {% capture order_value %}order_value_{{i}}{% endcapture %}
+                                {% capture shipping_charge %}shipping_charge_{{i}}{% endcapture %}
+                              <tr>
+                                <td>{{block.settings[order_value]}}</td>
+                                <td>{{block.settings[shipping_charge]}}</td>
+                              </tr>
+                            {% endfor %}
+                          </tbody>
+                        </table>
+                        </div>
+                  </div>
+                  </div>
+                  </popover-content> 
+
+                  <drawer-content id="product-{{ section.id }}-{{ product.id }}-measurement-drawer" class="drawer drawer--large hidden-phone">
+                    <span class="drawer__overlay"></span>
+        
+                    <header class="drawer__header">
+                      <p class="drawer__title heading h6">How do I provide custom measurements?</p>
+                      <button type="button" class="drawer__close-button tap-area" data-action="close" title="{{ 'general.accessibility.close' | t | escape }}">
+                        {%- render 'icon' with 'close' -%}
+                      </button>
+                    </header>
+                    <div class="drawer__content drawer__content--padded-start">
+                      <div class="rte">
+                        {{ block.settings.content }}
+                      </div>
+                    </div>
+                  </drawer-content>
+                  <popover-content id="product-{{ section.id }}-{{ product.id }}-measurement-popover" class="popover hidden-tablet-and-up">
+                    <span class="popover__overlay"></span>
+        
+                    <header class="popover__header">
+                      <span class="popover__title heading h6">How do I provide custom measurements?</span>
+        
+                      <button type="button" class="popover__close-button tap-area tap-area--large" data-action="close" title="{{ 'general.accessibility.close' | t | escape }}">
+                        {%- render 'icon' with 'close' -%}
+                      </button>
+                    </header>
+                    <div class="popover__content">
+                      <div class="rte">
+                        {{ block.settings.content }}
+                      </div>
+                  </div>
+                  </popover-content>
+           
+              {%- comment -%}
       ----------------------------------------------------------------------------------------------------------------
       CUSTOM LIQUID
       ----------------------------------------------------------------------------------------------------------------

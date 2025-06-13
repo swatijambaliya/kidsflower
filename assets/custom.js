@@ -149,6 +149,13 @@ $(document).ready(function(){
         clearInterval(intervalGet); 
     } 
   },100);
+  if($('.product-form')){
+    let daysToAddStart = parseInt($('.product-form').data('shipday')); 
+    let daysToAddEnd = daysToAddStart + 5;
+    var startDate = getFormattedDate(daysToAddStart);
+    var endDate = getFormattedDate(daysToAddEnd);
+    $('.lm-grey-box > p:first-child').html(`Get it by ${startDate} - ${endDate}`);
+  }
   
      function getFormattedDate(daysToAdd) {
         var date = new Date();
@@ -164,6 +171,7 @@ $(document).ready(function(){
         return `${dayName} ${monthName} ${dayNumber}`;
     }
 });
+
 $('.size_chart_tab').click(function(e){
     e.preventDefault(); 
   $('.size_chart_tab').removeClass('active');
